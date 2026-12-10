@@ -47,3 +47,11 @@
 @@||dl.dropboxusercontent.com^$important
 @@||ns1.dropbox.com^$important
 @@||ns2.dropbox.com^$important
+#Capcut
+@@||capcut.com^
+@@||capcutapi.com^
+@@||capcutapi.us^
+
+
+
+
