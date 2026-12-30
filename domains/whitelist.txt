@@ -51,8 +51,7 @@
 @@||capcut.com^
 @@||capcutapi.com^
 @@||capcutapi.us^
-#Sernande
-@@||sernande.net^
+
 
 
 
